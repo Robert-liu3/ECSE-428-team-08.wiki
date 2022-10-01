@@ -4,9 +4,9 @@ Present:
 Robert, Arturo, Vadim, Danny, Noah/Jian Long, Abiola, Michelle, Jerry, Evan
 
 Agenda:
-Introductions to teammates
-Creating Project Preparation document
-Giving tasks
+- Introductions to teammates
+- Creating Project Preparation document
+- Giving tasks
 
 Discussion points:
 - Setting weekly meetings to Monday at 3 pm
