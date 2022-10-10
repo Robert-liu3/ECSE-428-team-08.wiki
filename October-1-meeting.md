@@ -1,5 +1,7 @@
 ### Meeting Minutes
 
+Time: 60 min
+
 Present:
 Robert, Arturo, Vadim, Danny, Noah/Jian Long, Abiola, Michelle, Jerry, Evan
 
