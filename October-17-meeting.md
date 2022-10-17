@@ -6,6 +6,7 @@ Present:
 
 Agenda:
 
+- Update on everyone's progress
 - Task list update
 
 Discussion points:
