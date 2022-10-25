@@ -6,14 +6,16 @@ Present: Robert, Arturo, Vadim, Noah/Jian Long, Michelle, Jerry, Evan, Cedric
 
 Agenda:
 
-- Update on everyone's progress
-- Task list update
+- Redistribution of tasks
+- Need to automate acceptance test PRIORITY #1
+- Delete useless branches
+
 
 Discussion points:
 
-- Leave news as a separate page
-- Put charts on the home page
-- No login does not restrict access to News and Charts
+- Cyprus for testing to see if frontend looks like that
+- Travis
+- Github actions
 
 Action Items:
-- Finish current tasks by next Sunday
+- Finish Tests for each part of the pages
