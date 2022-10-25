@@ -2,20 +2,18 @@ Meeting Minutes
 
 Time: 17 minutes
 
-Present: Robert, Arturo, Vadim, Noah/Jian Long, Michelle, Jerry, Evan, Cedric
+Present: Robert, Arturo, Vadim, Noah/Jian Long, Michelle, Evan, Cedric, Abiola, Danny
 
 Agenda:
 
-- Redistribution of tasks
-- Need to automate acceptance test PRIORITY #1
-- Delete useless branches
-
+- Update on everyone's progress
+- Task list update
 
 Discussion points:
 
-- Cyprus for testing to see if frontend looks like that
-- Travis
-- Github actions
+- Leave news as a separate page
+- Put charts on the home page
+- No login does not restrict access to News and Charts
 
 Action Items:
-- Finish Tests for each part of the pages
+- Finish current tasks by next Sunday
